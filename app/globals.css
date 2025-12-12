@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.index{
+    z-index: 10000;
+}
+
+.index2{
+    z-index: 100050;
+}
+
+.index3{
+    z-index: 100090;
+}
+
+.index4{
+    z-index: 100099;
+}
+
+.heightz{
+    height: 10rem;
+}
