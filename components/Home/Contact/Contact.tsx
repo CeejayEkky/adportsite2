@@ -23,7 +23,7 @@ const Contact = () => {
             Want some help?
           </h1>
           <p className="text-gray-400 mt-6 text-base sm:text-lg">
-            Schedule a text or call with me, let's help each other and discuss
+            Schedule a text or call me, let's help each other and discuss
             how your goals can be achieved.
           </p>
           <div className="mt-7">
